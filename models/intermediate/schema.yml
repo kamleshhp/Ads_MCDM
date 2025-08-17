@@ -1,0 +1,12 @@
+version: 2
+
+models:
+  - name: int_paid_ads
+    description: "Intermediate model combining Bing, Facebook, TikTok, Twitter ads"
+    columns:
+      - name: source
+        tests: [not_null]
+      - name: campaign_id
+        tests: [not_null]
+      - name: impressions
+        tests: [not_null]

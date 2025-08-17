@@ -1,0 +1,14 @@
+version: 2
+
+models:
+  - name: paid_ads__basic_performance
+    description: "Final mart: unified paid ads performance"
+    columns:
+      - name: date
+        tests: [not_null]
+      - name: impressions
+        tests: [not_null]
+      - name: clicks
+        tests: [not_null]
+      - name: spend
+        tests: [not_null]

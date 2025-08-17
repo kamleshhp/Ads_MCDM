@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: stg_bing_ads
+    description: "Staging model for Bing ads"
+    columns:
+      - name: ad_id
+        tests: [not_null]
+      - name: campaign_id
+        tests: [not_null]
+
+  - name: stg_facebook_ads
+    description: "Staging model for Facebook ads"
+    columns:
+      - name: ad_id
+        tests: [not_null]
+      - name: campaign_id
+        tests: [not_null]
+
+  - name: stg_tiktok_ads
+    description: "Staging model for TikTok ads"
+    columns:
+      - name: ad_id
+        tests: [not_null]
+      - name: campaign_id
+        tests: [not_null]
+
+  - name: stg_twitter_ads
+    description: "Staging model for Twitter ads"
+    columns:
+      - name: campaign_id
+        tests: [not_null]
